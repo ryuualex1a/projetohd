@@ -9,6 +9,10 @@
 :root {
     --color-light: #f4f4f4;
     --color-orange: #ff6600;
+    --color-dark: #111111;
+    --spacing-sm: 10px; 
+    --spacing-md: 20px;
+    --spacing-lg: 30px; 
 }
 
 html {
@@ -17,6 +21,7 @@ html {
 
 body {
     font-family: "Staatliches", sans-serif;
+    background-color: var(--color-dark);
 }
 
 /* Formatações para elementos que sempre se repetem  */
@@ -46,7 +51,7 @@ ul, ol {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    color: var(--color-light);
+    color: var(--spacing-md);
 }
 
 .header-hero {
@@ -54,12 +59,12 @@ ul, ol {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-inline: 20px;
+    padding-inline: var(--spacing-md);
 }
 
 .hero-menu {
     display: flex;
-    gap: 20px;
+    gap: var(--spacing-md);
 }
 
 .cta {
@@ -69,7 +74,7 @@ ul, ol {
     flex-direction: column;
     align-items: center; 
     justify-content: center; 
-    gap: 30px; 
+    gap: var(--spacing-lg); 
 }
 
 .cta h2 {
@@ -87,7 +92,7 @@ ul, ol {
 .btn{ 
     border: 2px solid var(--color-orange);
     background-color:var(--color-orange);
-    padding: 10px 30px; 
+    padding: var(--spacing-sm) var(--spacing-lg); 
     border-radius: 80px;
 }
 
@@ -113,7 +118,36 @@ ul, ol {
     }
 }
 
+.motos{
+    height: 100dvh;  
+    width: 90%; 
+    padding: var(--spacing-md);
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    border: 1px solid #fff; 
+    margin: var(--spacing-sm) auto;
+}
 
-.motos, .conheca, .galeria {
+.grid-motos{
+    width: 100%;
+}
+
+.moto-item{
+    width: 30%;
+}
+
+.moto-item img{
+    width: 100%;
+}
+
+.motos h2{
+    font-size: 8vmin;
+}
+
+.color-orange{
+    color:var(--color-orange); 
+}
+
+.conheca, .galeria {
     height: 100dvh;
 }
